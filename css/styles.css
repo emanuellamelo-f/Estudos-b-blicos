@@ -1,0 +1,113 @@
+* { 
+  font-family: 'Inter', sans-serif; 
+}
+
+.font-serif { 
+  font-family: 'Crimson Pro', serif; 
+}
+
+.reading-card { 
+  transition: all 0.3s ease; 
+}
+
+.reading-card:hover { 
+  transform: translateY(-2px); 
+}
+
+.reading-card.completed { 
+  opacity: 0.7; 
+}
+
+.reading-card.completed .card-check { 
+  background: linear-gradient(135deg, #10b981, #34d399); 
+}
+
+.progress-ring { 
+  transform: rotate(-90deg); 
+}
+
+.period-header { 
+  position: sticky; 
+  top: 0; 
+  z-index: 10; 
+}
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(10px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+.animate-fade-in { 
+  animation: fadeIn 0.4s ease forwards; 
+}
+
+::-webkit-scrollbar { 
+  width: 8px; 
+}
+
+::-webkit-scrollbar-track { 
+  background: #1e293b; 
+}
+
+::-webkit-scrollbar-thumb { 
+  background: #06b6d4; 
+  border-radius: 4px; 
+}
+
+.tab-btn.active, .bible-version-btn.active {
+  background: #f59e0b;
+  color: #1e293b;
+}
+
+.calendar-day { 
+  transition: all 0.2s; 
+}
+
+.calendar-day:hover { 
+  background: #06b6d4 !important; 
+}
+
+.calendar-day.completed { 
+  background: #10b981; 
+  color: white; 
+}
+
+.calendar-day.today { 
+  border: 2px solid #f59e0b; 
+}
+
+.tab-content { 
+  display: none; 
+}
+
+.tab-content.active { 
+  display: block; 
+}
+
+footer {
+  margin-top: auto;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  footer > div {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  footer > div > div {
+    width: 100%;
+  }
+}
